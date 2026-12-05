@@ -337,3 +337,12 @@ original_code,original_name,translated_name,HCAT3_name,HCAT3_code,HCAT2_name,HCA
 0336,"kanep, Tisza",Hemp Tisza,hemp_cannabis,3301061000,hemp_cannabis,3301061000
 0337,koirohi,Wormwood,artemisia,3301061206,aromatic_medicinal_culinary_plants_spices_herbs,3301061200
 0338,Unknown,Unknown,not_known_and_other,3399000000,not_known_and_other,3399000000
+0339,suvi speltanisu allakülvita,Spring spelt,spring_spelt,3301011002,summer_spelt,3301011003
+0340,suvi speltanisu liblikõieliste allakülviga,Spring spelt undersown with legumes,spring_spelt,3301011002,summer_spelt,3301011003
+0341,tali speltanisu allakülvita,Winter spelt,winter_spelt,3301011001,winter_spelt,3301011001
+0342,tali speltanisu liblikõieliste allakülviga,Winter spelt undersown with legumes,winter_spelt,3301011001,winter_spelt,3301011001
+0343,suvi kõvanisu (pundnisu) allakülvita,Spring durum wheat,spring_durum_hard_wheat,3301010202,spring_durum_hard_wheat,3301010202
+0344,tali kõvanisu (pundnisu) allakülvita,Winter durum wheat,winter_durum_hard_wheat,3301010201,winter_durum_hard_wheat,3301010201
+0345,"kanep, Finola2",Hemp Finola2,finola,3301061001,finola,3301061001
+0346,"kanep, Ostara 9",Hemp Ostara 9,hemp_cannabis,3301061000,hemp_cannabis,3301061000
+0347,"kanep, Carmagnola",Hemp Carmagnola,hemp_cannabis,3301061000,hemp_cannabis,3301061000
